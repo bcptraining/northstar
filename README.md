@@ -1,2 +1,2 @@
 # northstar
-Snowflake Northstar Training 
+Snowflake Northstar Training.
